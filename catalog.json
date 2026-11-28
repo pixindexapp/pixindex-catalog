@@ -1,7 +1,7 @@
 {
- "version": 14,
- "publishedAt": "2026-11-26T01:15:42Z",
- "entryCount": 403,
+ "version": 15,
+ "publishedAt": "2026-11-28T18:49:11Z",
+ "entryCount": 404,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13625,6 +13625,33 @@
    "hyper": null,
    "roster": null,
    "blurb": "Thrilljoy Asia x Pop Life exclusive by artist Harvey Tolibao, released in the Philippines as a Christmas Toys & Collectibles Fair exclusive. Monkey Boy wears goggles and a gas mask. The ultra chase is an all-black Monkey Boy.",
+   "event": "Christmas Toys & Collectibles Fair",
+   "retailer": "PopLife"
+  },
+  {
+   "id": "pix-prayer",
+   "name": "PIX! Prayer",
+   "handle": "pix-prayer",
+   "url": null,
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "run": null,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "ultra": {
+    "name": "Prayer",
+    "pieces": 24
+   },
+   "hyper": null,
+   "roster": null,
+   "blurb": "Thrilljoy Asia x Pop Life exclusive by artist Reen Barrera, released in the Philippines as a Christmas Toys & Collectibles Fair exclusive. Prayer is a lamb with hands clasped in prayer, standing on a jack-in-the-box with a crank. The ultra chase is covered in colorful paint drips.",
    "event": "Christmas Toys & Collectibles Fair",
    "retailer": "PopLife"
   }
