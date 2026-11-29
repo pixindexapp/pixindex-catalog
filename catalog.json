@@ -1,7 +1,7 @@
 {
- "version": 16,
- "publishedAt": "2026-11-29T00:53:38Z",
- "entryCount": 404,
+ "version": 17,
+ "publishedAt": "2026-11-29T01:00:58Z",
+ "entryCount": 406,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -11971,7 +11971,7 @@
    "chase16": false,
    "super": null,
    "ultra": {
-    "name": "Bloo",
+    "name": "Bloo (Slytherin)",
     "pieces": 24
    },
    "roster": null,
@@ -12001,7 +12001,7 @@
    "chase16": false,
    "super": null,
    "ultra": {
-    "name": "Bloo",
+    "name": "Bloo (Ravenclaw)",
     "pieces": 24
    },
    "roster": null,
@@ -13654,6 +13654,63 @@
    "blurb": "Thrilljoy Asia x Pop Life exclusive by artist Reen Barrera, released in the Philippines as a Christmas Toys & Collectibles Fair exclusive. Prayer is a lamb with hands clasped in prayer, standing on a jack-in-the-box with a crank. The ultra chase is covered in colorful paint drips.",
    "event": "Christmas Toys & Collectibles Fair",
    "retailer": "PopLife"
+  },
+  {
+   "id": "bwk-bloo-trophy",
+   "name": "PIX! Bloo: Boardwalk Bash",
+   "handle": "bwk-bloo-trophy",
+   "url": null,
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "run": 400,
+   "release": "2025-07-26",
+   "cats": [
+    "sdcc",
+    "exclusive",
+    "party"
+   ],
+   "in_stock": false,
+   "chase16": false,
+   "super": null,
+   "ultra": null,
+   "roster": null,
+   "blurb": "Boardwalk Bash (SDCC 2025) party exclusive. The Block Party Champions Bloo: gold outfit holding the Block Party Champions 2025 trophy, awarded to Team Bloo at the event. Limited to 400 pieces.",
+   "retailer": null,
+   "chase_name": null,
+   "hyper": null,
+   "event": "Boardwalk Bash (SDCC 2025)",
+   "hero_name": "Bloo"
+  },
+  {
+   "id": "bwk-space-ghost",
+   "name": "PIX! Space Ghost: Boardwalk Bash",
+   "handle": "bwk-space-ghost",
+   "url": null,
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "run": 500,
+   "release": "2025-07-26",
+   "cats": [
+    "sdcc",
+    "exclusive",
+    "party"
+   ],
+   "in_stock": false,
+   "chase16": false,
+   "super": null,
+   "ultra": {
+    "name": "Space Ghost",
+    "pieces": 24
+   },
+   "roster": null,
+   "blurb": "Boardwalk Bash (SDCC 2025) party exclusive. Silver Space Ghost; the Ultra Chase is the 24-piece silver version. Limited to 500 pieces.",
+   "retailer": null,
+   "chase_name": null,
+   "hyper": null,
+   "event": "Boardwalk Bash (SDCC 2025)",
+   "hero_name": "Space Ghost"
   }
  ]
 }
