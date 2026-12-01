@@ -1,7 +1,7 @@
 {
- "version": 17,
- "publishedAt": "2026-11-29T01:00:58Z",
- "entryCount": 406,
+ "version": 18,
+ "publishedAt": "2026-12-01T09:47:53Z",
+ "entryCount": 407,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13711,6 +13711,30 @@
    "hyper": null,
    "event": "Boardwalk Bash (SDCC 2025)",
    "hero_name": "Space Ghost"
+  },
+  {
+   "id": "pix-jose",
+   "name": "PIX! Jose",
+   "handle": "pix-jose",
+   "url": null,
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "run": null,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Maria",
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Thrilljoy Asia x Pop Life exclusive from the Heartlings line, released in the Philippines. Jose wears a woven salakot hat and a red neckerchief and carries a guitar, in the classic harana serenade style. The 1-in-6 chase is Maria, in a traditional embroidered dress carrying a basket of fruit.",
+   "event": null,
+   "retailer": "PopLife"
   }
  ]
 }
