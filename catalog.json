@@ -1,7 +1,7 @@
 {
- "version": 18,
- "publishedAt": "2026-12-01T09:47:53Z",
- "entryCount": 407,
+ "version": 19,
+ "publishedAt": "2026-12-02T13:06:24Z",
+ "entryCount": 408,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13734,6 +13734,30 @@
    "roster": null,
    "blurb": "Thrilljoy Asia x Pop Life exclusive from the Heartlings line, released in the Philippines. Jose wears a woven salakot hat and a red neckerchief and carries a guitar, in the classic harana serenade style. The 1-in-6 chase is Maria, in a traditional embroidered dress carrying a basket of fruit.",
    "event": null,
+   "retailer": "PopLife"
+  },
+  {
+   "id": "pix-lehua",
+   "name": "PIX! Lehua",
+   "handle": "pix-lehua",
+   "url": null,
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "run": null,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Lehua",
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Thrilljoy Asia x Pop Life exclusive from the Heartlings line. Lehua wears a red floral sarong with a red hibiscus in her hair, holding a wooden Aloha sign. The 1-in-6 chase is Lehua in a blue sarong. Available only at the 2026 Christmas Toys & Collectibles Fair.",
+   "event": "Christmas Toys & Collectibles Fair",
    "retailer": "PopLife"
   }
  ]
