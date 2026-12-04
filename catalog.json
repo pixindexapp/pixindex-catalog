@@ -1,7 +1,7 @@
 {
- "version": 19,
- "publishedAt": "2026-12-02T13:06:24Z",
- "entryCount": 408,
+ "version": 20,
+ "publishedAt": "2026-12-04T12:30:19Z",
+ "entryCount": 409,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13757,6 +13757,33 @@
    "hyper": null,
    "roster": null,
    "blurb": "Thrilljoy Asia x Pop Life exclusive from the Heartlings line. Lehua wears a red floral sarong with a red hibiscus in her hair, holding a wooden Aloha sign. The 1-in-6 chase is Lehua in a blue sarong. Available only at the 2026 Christmas Toys & Collectibles Fair.",
+   "event": "Christmas Toys & Collectibles Fair",
+   "retailer": "PopLife"
+  },
+  {
+   "id": "pix-siyokoy",
+   "name": "PIX! Siyokoy",
+   "handle": "pix-siyokoy",
+   "url": null,
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "run": 3000,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Siyokoy",
+   "super": null,
+   "ultra": {
+    "name": "Siyokoy",
+    "pieces": 24
+   },
+   "hyper": null,
+   "roster": null,
+   "blurb": "Thrilljoy Asia x Pop Life exclusive from the Legendary Creatures & Myths line. Siyokoy, the fierce guardian of the deep from Philippine folklore, in green with glowing red eyes. The 1-in-6 chase is a black Siyokoy, and the Ultra Chase is a silver Siyokoy. Limited to 3,000 pieces. Available only at the 2026 Christmas Toys & Collectibles Fair.",
    "event": "Christmas Toys & Collectibles Fair",
    "retailer": "PopLife"
   }
