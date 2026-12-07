@@ -1,7 +1,7 @@
 {
- "version": 20,
- "publishedAt": "2026-12-04T12:30:19Z",
- "entryCount": 409,
+ "version": 21,
+ "publishedAt": "2026-12-07T13:52:43Z",
+ "entryCount": 410,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13784,6 +13784,32 @@
    "hyper": null,
    "roster": null,
    "blurb": "Thrilljoy Asia x Pop Life exclusive from the Legendary Creatures & Myths line. Siyokoy, the fierce guardian of the deep from Philippine folklore, in green with glowing red eyes. The 1-in-6 chase is a black Siyokoy, and the Ultra Chase is a silver Siyokoy. Limited to 3,000 pieces. Available only at the 2026 Christmas Toys & Collectibles Fair.",
+   "event": "Christmas Toys & Collectibles Fair",
+   "retailer": "PopLife"
+  },
+  {
+   "id": "pix-holiday-team-3pack",
+   "name": "PIX! Team Redd, Team Bloo & Team Tux (Holiday 3-Pack)",
+   "handle": "pix-holiday-team-3pack",
+   "url": null,
+   "type": "PIX!",
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-holiday-team-3pack.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-holiday-team-3pack.jpg"
+   ],
+   "run": null,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Thrilljoy Asia x Pop Life holiday 3-pack: Team Redd, Team Bloo and Team Tux in their Christmas outfits, in one gift box. Available only at the 2026 Christmas Toys & Collectibles Fair.",
    "event": "Christmas Toys & Collectibles Fair",
    "retailer": "PopLife"
   }
