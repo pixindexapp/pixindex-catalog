@@ -1,7 +1,7 @@
 {
- "version": 21,
- "publishedAt": "2026-12-07T13:52:43Z",
- "entryCount": 410,
+ "version": 22,
+ "publishedAt": "2026-12-08T00:54:47Z",
+ "entryCount": 411,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13812,6 +13812,39 @@
    "blurb": "Thrilljoy Asia x Pop Life holiday 3-pack: Team Redd, Team Bloo and Team Tux in their Christmas outfits, in one gift box. Available only at the 2026 Christmas Toys & Collectibles Fair.",
    "event": "Christmas Toys & Collectibles Fair",
    "retailer": "PopLife"
+  },
+  {
+   "id": "pix-buddy-the-elf-wb-shop",
+   "name": "PIX! Buddy the Elf (WB Shop)",
+   "handle": "pix-buddy-the-elf-wb-shop",
+   "url": "https://wbshop.com/products/elf-x-thrilljoy-pix-buddy-the-elf\u2122-limited-edition-random-figure-with-chance-of-chase",
+   "type": "PIX!",
+   "img": "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf_Hero_-1.1793922498214.jpg?v=1793922538&width=800",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf_Hero_-1.1793922498214.jpg?v=1793922538&width=800",
+    "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf-O-Card.1793922498452.jpg?v=1793922538&width=800",
+    "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf_Hero_front.1793922498158.jpg?v=1793922537&width=800",
+    "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf_Hero_.1793922498324.jpg?v=1793922538&width=800",
+    "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf_Chase_-1.1793922497992.jpg?v=1793922536&width=800",
+    "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf_Chase_front.1793922497774.jpg?v=1793922536&width=800",
+    "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf_Chase_.1793922498066.jpg?v=1793922537&width=800",
+    "https://cdn.shopify.com/s/files/1/0530/8517/5981/files/6835-ThrilljoyPIX_-Elf-BuddytheElf_Chase_turn-around.1793922497877.jpg?v=1793922536&width=800"
+   ],
+   "run": null,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": null,
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Buddy the Elf from Elf, in his green outfit holding a snow globe \u2014 a 2026 exclusive edition sold only through the WB Shop and at The Elf Experience at Rockefeller Center, with the box stamped 2026 Exclusive. Sold as a random figure with 1-in-6 odds of the chase. Not the 2024 Buddy the Elf release, which holds a bottle of maple syrup.",
+   "event": null,
+   "retailer": "WB Shop"
   }
  ]
 }
