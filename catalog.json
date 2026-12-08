@@ -1,7 +1,7 @@
 {
- "version": 22,
- "publishedAt": "2026-12-08T00:54:47Z",
- "entryCount": 411,
+ "version": 23,
+ "publishedAt": "2026-12-08T18:40:07Z",
+ "entryCount": 414,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13845,6 +13845,87 @@
    "blurb": "Buddy the Elf from Elf, in his green outfit holding a snow globe \u2014 a 2026 exclusive edition sold only through the WB Shop and at The Elf Experience at Rockefeller Center, with the box stamped 2026 Exclusive. Sold as a random figure with 1-in-6 odds of the chase. Not the 2024 Buddy the Elf release, which holds a bottle of maple syrup.",
    "event": null,
    "retailer": "WB Shop"
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "run": null,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "hyper": null,
+   "roster": null,
+   "event": "Christmas Toys & Collectibles Fair",
+   "retailer": "PopLife",
+   "id": "pix-team-redd",
+   "name": "PIX! Team Redd",
+   "handle": "pix-team-redd",
+   "ultra": {
+    "name": "Team Redd",
+    "pieces": 24
+   },
+   "blurb": "Team Redd, the red panda in a striped bucket hat, green hoodie and red overalls \u2014 one of the Thrilljoy Asia x Pop Life holiday team with Team Bloo and Team Tux, a Christmas Toys & Collectibles Fair exclusive. His Ultra Chase is an all-gingerbread version. The three are also sold together in the Holiday 3-Pack."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "run": null,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "hyper": null,
+   "roster": null,
+   "event": "Christmas Toys & Collectibles Fair",
+   "retailer": "PopLife",
+   "id": "pix-team-bloo",
+   "name": "PIX! Team Bloo",
+   "handle": "pix-team-bloo",
+   "ultra": {
+    "name": "Team Bloo",
+    "pieces": 24
+   },
+   "blurb": "Team Bloo, the yeti in a green Christmas jumpsuit \u2014 one of the Thrilljoy Asia x Pop Life holiday team with Team Redd and Team Tux, a Christmas Toys & Collectibles Fair exclusive. His Ultra Chase is a gingerbread version holding a PopLife bag. The three are also sold together in the Holiday 3-Pack."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "run": null,
+   "release": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "hyper": null,
+   "roster": null,
+   "event": "Christmas Toys & Collectibles Fair",
+   "retailer": "PopLife",
+   "id": "pix-team-tux",
+   "name": "PIX! Team Tux",
+   "handle": "pix-team-tux",
+   "ultra": {
+    "name": "Team Tux",
+    "pieces": 24
+   },
+   "blurb": "Team Tux, the penguin in a red aviator hat and goggles with a striped scarf, holding a red Thrilljoy mug \u2014 one of the Thrilljoy Asia x Pop Life holiday team with Team Redd and Team Bloo, a Christmas Toys & Collectibles Fair exclusive. His Ultra Chase is a gingerbread aviator version. The three are also sold together in the Holiday 3-Pack."
   }
  ]
 }
