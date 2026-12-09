@@ -1,7 +1,7 @@
 {
- "version": 23,
- "publishedAt": "2026-12-08T18:40:07Z",
- "entryCount": 414,
+ "version": 24,
+ "publishedAt": "2026-12-09T14:37:07Z",
+ "entryCount": 416,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13926,6 +13926,57 @@
     "pieces": 24
    },
    "blurb": "Team Tux, the penguin in a red aviator hat and goggles with a striped scarf, holding a red Thrilljoy mug \u2014 one of the Thrilljoy Asia x Pop Life holiday team with Team Redd and Team Bloo, a Christmas Toys & Collectibles Fair exclusive. His Ultra Chase is a gingerbread aviator version. The three are also sold together in the Holiday 3-Pack."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "retailer": "PopLife",
+   "id": "pix-aswang-toycon",
+   "name": "PIX! Aswang (ToyCon)",
+   "handle": "pix-aswang-toycon",
+   "run": 3000,
+   "release": "2026-06-12",
+   "chase16": false,
+   "chase_name": null,
+   "super": {
+    "name": "Aswang",
+    "pieces": 48
+   },
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "event": "ToyCon PH 2026",
+   "blurb": "Aswang, the winged night terror of Philippine folklore, from the Legendary Creatures & Myths line by Thrilljoy Asia x Pop Life \u2014 matte gray hero, with a glow-in-the-dark green Super Chase splattered in blood. A ToyCon PH exclusive, released at ToyCon in June 2026. A second, silver Aswang followed at the Christmas Toys & Collectibles Fair."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "retailer": "PopLife",
+   "id": "pix-aswang",
+   "name": "PIX! Aswang",
+   "handle": "pix-aswang",
+   "run": 1000,
+   "release": null,
+   "chase16": true,
+   "chase_name": "Aswang",
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "event": "Christmas Toys & Collectibles Fair",
+   "blurb": "Aswang, the winged night terror of Philippine folklore, from the Legendary Creatures & Myths line by Thrilljoy Asia x Pop Life \u2014 silver hero, with a blood-splattered 1-in-6 chase. Limited to 1,000 pieces, available only at the 2026 Christmas Toys & Collectibles Fair. The second Aswang release, after the gray ToyCon edition."
   }
  ]
 }
