@@ -1,7 +1,7 @@
 {
- "version": 25,
- "publishedAt": "2026-12-10T13:41:30Z",
- "entryCount": 418,
+ "version": 26,
+ "publishedAt": "2026-12-10T16:01:47Z",
+ "entryCount": 422,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -6870,6 +6870,14 @@
     {
      "name": "Tux",
      "tier": "Common"
+    },
+    {
+     "name": "Bloo in pink glasses",
+     "tier": "Common"
+    },
+    {
+     "name": "Bloo (Gold)",
+     "tier": "Secret"
     }
    ],
    "blurb": "Join Bloo and his friends on their next mini adventure! In this mystery box, you have the chance to pull one of six of these lovable characters: Bloo in a fluffy hat, Bloo in a jumpsuit, Bloo in a parka, Redd, or Tux! Each collectible comes in an interlocking and stackable mini Pixl Frame. 1 of the 6 collectibles will come with the logo plaque to showcase at the top of the completed collection. A limited number of 300 hyper-rare \u201cchase\u201d pieces will be redeemable for a special 12\u201d MEGA PIX! Tear into the thrill to find out what charming character will be added to your collection! When purchasing the whole set, you\u2019ll receive all 6 variations with no repetitions.",
@@ -14028,6 +14036,121 @@
    "roster": null,
    "event": "Christmas Toys & Collectibles Fair",
    "blurb": "Bloo reimagined by artist Reen Barrera for Thrilljoy Asia x Pop Life \u2014 white-furred hero with a stitched eyepatch, gray jacket, green pants and a white PopLife bag, with a black-and-orange splattered 1-in-6 chase. Available only at the 2026 Christmas Toys & Collectibles Fair. The second Reen Barrera Bloo release, after the ToyCon edition."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "retailer": "PopLife",
+   "id": "pix-bloo-in-barong-toycon",
+   "name": "PIX! Bloo in Barong (ToyCon)",
+   "handle": "pix-bloo-in-barong-toycon",
+   "run": 200,
+   "release": "2026-06-12",
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "ultra": {
+    "name": "Bloo",
+    "pieces": 24
+   },
+   "hyper": null,
+   "roster": null,
+   "event": "ToyCon PH 2026",
+   "hero_name": "Bloo",
+   "blurb": "Bloo in a white barong with yellow embroidery, one of the three individually boxed Thrilljoy Asia Circus Manila Party Box mascots at ToyCon PH x PopLife Festival 2026. Limited to 200 pieces, with a 24-piece Ultra Chase in a silver Thrilljoy shirt, red shorts and a glittery blue hat."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "retailer": "PopLife",
+   "id": "pix-redd-toycon",
+   "name": "PIX! Redd (ToyCon)",
+   "handle": "pix-redd-toycon",
+   "run": 200,
+   "release": "2026-06-12",
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "ultra": {
+    "name": "Redd",
+    "pieces": 24
+   },
+   "hyper": null,
+   "roster": null,
+   "event": "ToyCon PH 2026",
+   "hero_name": "Redd",
+   "blurb": "Redd in a white bucket hat and red overalls, one of the three individually boxed Thrilljoy Asia Circus Manila Party Box mascots at ToyCon PH x PopLife Festival 2026. Limited to 200 pieces, with a 24-piece Ultra Chase in a dark cap, blue hoodie and silver metallic overalls."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "retailer": "PopLife",
+   "id": "pix-tux-toycon",
+   "name": "PIX! Tux (ToyCon)",
+   "handle": "pix-tux-toycon",
+   "run": 200,
+   "release": "2026-06-12",
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "ultra": {
+    "name": "Tux",
+    "pieces": 24
+   },
+   "hyper": null,
+   "roster": null,
+   "event": "ToyCon PH 2026",
+   "hero_name": "Tux",
+   "blurb": "Tux in an aviator hat and goggles with a red bow tie and red overalls, one of the three individually boxed Thrilljoy Asia Circus Manila Party Box mascots at ToyCon PH x PopLife Festival 2026. Limited to 200 pieces, with a 24-piece Ultra Chase in yellow goggles and bow tie and blue overalls."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "cats": [
+    "megacon",
+    "exclusive",
+    "party",
+    "horror"
+   ],
+   "in_stock": false,
+   "retailer": null,
+   "id": "bbq-monster-a-quiet-place",
+   "name": "PIX! Monster (A Quiet Place): Backyard Bash",
+   "handle": "bbq-monster-a-quiet-place",
+   "run": 1000,
+   "release": "2026-03-21",
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "ultra": {
+    "name": "Lee Abbott",
+    "pieces": 24
+   },
+   "hyper": null,
+   "roster": null,
+   "event": "Florida's Backyard Bash (MegaCon 2026)",
+   "hero_name": "Monster",
+   "blurb": "The Monster from A Quiet Place, from the Block Party 2026 PIX! Pack at Florida's Backyard Bash (MegaCon 2026). Limited to 1,000 pieces, with Lee Abbott as the 24-piece Ultra Chase."
   }
  ]
 }
