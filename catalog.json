@@ -1,7 +1,7 @@
 {
- "version": 24,
- "publishedAt": "2026-12-09T14:37:07Z",
- "entryCount": 416,
+ "version": 25,
+ "publishedAt": "2026-12-10T13:41:30Z",
+ "entryCount": 418,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -13977,6 +13977,57 @@
    "roster": null,
    "event": "Christmas Toys & Collectibles Fair",
    "blurb": "Aswang, the winged night terror of Philippine folklore, from the Legendary Creatures & Myths line by Thrilljoy Asia x Pop Life \u2014 silver hero, with a blood-splattered 1-in-6 chase. Limited to 1,000 pieces, available only at the 2026 Christmas Toys & Collectibles Fair. The second Aswang release, after the gray ToyCon edition."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "retailer": "PopLife",
+   "id": "pix-bloo-x-reen-barrera-toycon",
+   "name": "PIX! Bloo x Reen Barrera (ToyCon)",
+   "handle": "pix-bloo-x-reen-barrera-toycon",
+   "run": 3000,
+   "release": "2026-06-12",
+   "chase16": false,
+   "chase_name": null,
+   "super": null,
+   "ultra": {
+    "name": "Bloo",
+    "pieces": 24
+   },
+   "hyper": null,
+   "roster": null,
+   "event": "ToyCon PH 2026",
+   "blurb": "Bloo reimagined by artist Reen Barrera for Thrilljoy Asia x Pop Life \u2014 white-furred hero with a stitched eyepatch, brown jacket, black pants and a black PopLife bag, with a brown-furred Ultra Chase. Limited to 3,000 pieces, released as a ToyCon PH exclusive in June 2026. A second Reen Barrera Bloo followed at the Christmas Toys & Collectibles Fair."
+  },
+  {
+   "type": "PIX!",
+   "img": null,
+   "imgs": [],
+   "url": null,
+   "cats": [
+    "exclusive"
+   ],
+   "in_stock": false,
+   "retailer": "PopLife",
+   "id": "pix-bloo-x-reen-barrera",
+   "name": "PIX! Bloo x Reen Barrera",
+   "handle": "pix-bloo-x-reen-barrera",
+   "run": null,
+   "release": null,
+   "chase16": true,
+   "chase_name": "Bloo",
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "event": "Christmas Toys & Collectibles Fair",
+   "blurb": "Bloo reimagined by artist Reen Barrera for Thrilljoy Asia x Pop Life \u2014 white-furred hero with a stitched eyepatch, gray jacket, green pants and a white PopLife bag, with a black-and-orange splattered 1-in-6 chase. Available only at the 2026 Christmas Toys & Collectibles Fair. The second Reen Barrera Bloo release, after the ToyCon edition."
   }
  ]
 }
