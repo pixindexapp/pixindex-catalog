@@ -1,7 +1,7 @@
 {
- "version": 27,
- "publishedAt": "2026-12-13T21:23:22Z",
- "entryCount": 422,
+ "version": 28,
+ "publishedAt": "2026-12-22T16:28:24Z",
+ "entryCount": 423,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -14151,6 +14151,33 @@
    "event": "Florida's Backyard Bash (MegaCon 2026)",
    "hero_name": "Monster",
    "blurb": "The Monster from A Quiet Place, from the Block Party 2026 PIX! Pack at Florida's Backyard Bash (MegaCon 2026). Limited to 1,000 pieces, with Lee Abbott as the 24-piece Ultra Chase."
+  },
+  {
+   "id": "pix-loona",
+   "name": "PIX! Loona",
+   "handle": "pix-loona",
+   "url": null,
+   "type": "PIX2.0",
+   "img": null,
+   "imgs": [],
+   "run": 7500,
+   "release": null,
+   "cats": [
+    "animation"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Loona",
+   "super": null,
+   "ultra": {
+    "name": "Loona",
+    "pieces": 24
+   },
+   "hyper": null,
+   "roster": null,
+   "blurb": "Helluva Boss's Loona joins PIX! \u2014 the hellhound in her wolf form, with a 1-in-6 chase of Loona in her human form and an Ultra Chase Loona in a seated hellhound form.",
+   "event": null,
+   "retailer": null
   }
  ]
 }
