@@ -1,6 +1,6 @@
 {
- "version": 28,
- "publishedAt": "2026-12-22T16:28:24Z",
+ "version": 29,
+ "publishedAt": "2026-12-23T14:16:23Z",
  "entryCount": 423,
  "entries": [
   {
@@ -13191,8 +13191,10 @@
    "handle": "pix-kuchisake",
    "url": null,
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-kuchisake.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-kuchisake.jpg"
+   ],
    "run": 3000,
    "release": null,
    "cats": [
@@ -13218,8 +13220,10 @@
    "handle": "pix-white-lady",
    "url": null,
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-white-lady.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-white-lady.jpg"
+   ],
    "run": null,
    "release": null,
    "cats": [
@@ -13564,8 +13568,10 @@
    "handle": "pix-tala",
    "url": null,
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-tala.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-tala.jpg"
+   ],
    "run": 5000,
    "release": null,
    "cats": [
@@ -13591,8 +13597,10 @@
    "handle": "pix-kuya-taho",
    "url": null,
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-kuya-taho.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-kuya-taho.jpg"
+   ],
    "run": null,
    "release": null,
    "cats": [
@@ -13642,8 +13650,10 @@
    "handle": "pix-prayer",
    "url": null,
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-prayer.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-prayer.jpg"
+   ],
    "run": null,
    "release": null,
    "cats": [
@@ -13726,8 +13736,10 @@
    "handle": "pix-jose",
    "url": null,
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-jose.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-jose.jpg"
+   ],
    "run": null,
    "release": null,
    "cats": [
@@ -13750,8 +13762,10 @@
    "handle": "pix-lehua",
    "url": null,
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-lehua.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-lehua.jpg"
+   ],
    "run": null,
    "release": null,
    "cats": [
@@ -13774,8 +13788,10 @@
    "handle": "pix-siyokoy",
    "url": null,
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-siyokoy.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-siyokoy.jpg"
+   ],
    "run": 3000,
    "release": null,
    "cats": [
@@ -13856,8 +13872,10 @@
   },
   {
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-team-redd.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-team-redd.jpg"
+   ],
    "url": null,
    "run": null,
    "release": null,
@@ -13883,8 +13901,10 @@
   },
   {
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-team-bloo.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-team-bloo.jpg"
+   ],
    "url": null,
    "run": null,
    "release": null,
@@ -13910,8 +13930,10 @@
   },
   {
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-team-tux.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-team-tux.jpg"
+   ],
    "url": null,
    "run": null,
    "release": null,
@@ -13937,8 +13959,10 @@
   },
   {
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-aswang-toycon.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-aswang-toycon.jpg"
+   ],
    "url": null,
    "cats": [
     "exclusive"
@@ -13964,8 +13988,10 @@
   },
   {
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-aswang.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-aswang.jpg"
+   ],
    "url": null,
    "cats": [
     "exclusive"
@@ -13988,8 +14014,10 @@
   },
   {
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-bloo-x-reen-barrera-toycon.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-bloo-x-reen-barrera-toycon.jpg"
+   ],
    "url": null,
    "cats": [
     "exclusive"
@@ -14015,8 +14043,10 @@
   },
   {
    "type": "PIX!",
-   "img": null,
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-bloo-x-reen-barrera.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/pixindexapp/pixindex-catalog/main/pix-bloo-x-reen-barrera.jpg"
+   ],
    "url": null,
    "cats": [
     "exclusive"
