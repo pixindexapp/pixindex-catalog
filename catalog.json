@@ -1,7 +1,7 @@
 {
- "version": 29,
- "publishedAt": "2026-12-23T14:16:23Z",
- "entryCount": 423,
+ "version": 30,
+ "publishedAt": "2026-12-31T10:44:03Z",
+ "entryCount": 429,
  "entries": [
   {
    "id": "pix-scout-birthday",
@@ -14206,6 +14206,197 @@
    "hyper": null,
    "roster": null,
    "blurb": "Helluva Boss's Loona joins PIX! \u2014 the hellhound in her wolf form, with a 1-in-6 chase of Loona in her human form and an Ultra Chase Loona in a seated hellhound form.",
+   "event": null,
+   "retailer": null
+  },
+  {
+   "id": "helga-the-lovesick-poet",
+   "name": "PIX! Helga: The Lovesick Poet",
+   "handle": "helga-the-lovesick-poet",
+   "url": "https://thrilljoy.com/products/helga-the-lovesick-poet",
+   "type": "PIX2.0",
+   "img": "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/7030-ThrilljoyPIX_-HeyArnold-Helga-O-Card.png?v=1797976740&width=800",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/7030-ThrilljoyPIX_-HeyArnold-Helga-O-Card.png?v=1797976740&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/7030-ThrilljoyPIX_-HeyArnold-Helga_Hero_-1.png?v=1797976741&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/7030-ThrilljoyPIX_-HeyArnold-Helga_Hero.png?v=1797976740&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/7030-ThrilljoyPIX_-HeyArnold-Arnold_Chase_-1.png?v=1797976740&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/7030-ThrilljoyPIX_-HeyArnold-Arnold_Chase.png?v=1797976740&width=800"
+   ],
+   "run": 6000,
+   "release": "2027-01-15",
+   "cats": [
+    "animation"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Arnold",
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Hey Arnold!'s Helga joins PIX! \u2014 pink dress, blonde pigtails and oversized pink bow, holding her heart-shaped locket with Arnold inside.",
+   "event": null,
+   "retailer": null
+  },
+  {
+   "id": "dr-piranoid-the-master-of-mutation",
+   "name": "PIX! Dr. Piranoid: The Master of Mutation",
+   "handle": "dr-piranoid-the-master-of-mutation",
+   "url": "https://thrilljoy.com/products/dr-piranoid-the-master-of-mutation",
+   "type": "PIX2.0",
+   "img": "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6612-ThrilljoyPIX_-StreetSharks-Dr.Piranoid_-O-Card.png?v=1797976259&width=800",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6612-ThrilljoyPIX_-StreetSharks-Dr.Piranoid_-O-Card.png?v=1797976259&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6612-ThrilljoyPIX_-StreetSharks-Dr.Piranoid_Hero_-1.png?v=1797976259&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6612-ThrilljoyPIX_-StreetSharks-Dr.Piranoid_Hero.png?v=1797976259&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6612-ThrilljoyPIX_-StreetSharks-Dr.Piranoid_Chase_-1.png?v=1797976259&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6612-ThrilljoyPIX_-StreetSharks-Dr.Piranoid_Chase.png?v=1797976259&width=800"
+   ],
+   "run": 5000,
+   "release": "2027-01-15",
+   "cats": [
+    "animation"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Dr. Piranoid",
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Street Sharks' Dr. Piranoid joins PIX! \u2014 half man, half piranha, in his neon-green aquatic armor and eyepatch.",
+   "event": null,
+   "retailer": null
+  },
+  {
+   "id": "kermit-the-world-s-most-famous-frog",
+   "name": "PIX! Kermit: The World\u2019s Most Famous Frog",
+   "handle": "kermit-the-world-s-most-famous-frog",
+   "url": "https://thrilljoy.com/products/kermit-the-world-s-most-famous-frog",
+   "type": "PIX2.0",
+   "img": "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6831-ThrilljoyPIX_-MuppetsTheMuppetShow-KermittheFrog-O-Card.png?v=1797977734&width=800",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6831-ThrilljoyPIX_-MuppetsTheMuppetShow-KermittheFrog-O-Card.png?v=1797977734&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6831-ThrilljoyPIX_-MuppetsTheMuppetShow-KermittheFrog_Hero_-1.png?v=1797977734&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6831-ThrilljoyPIX_-MuppetsTheMuppetShow-KermittheFrog_Hero.png?v=1797977734&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6831-ThrilljoyPIX_-MuppetsTheMuppetShow-MissPiggy_Chase_-1.png?v=1797977734&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6831-ThrilljoyPIX_-MuppetsTheMuppetShow-MissPiggy_Chase.png?v=1797977734&width=800"
+   ],
+   "run": 5000,
+   "release": "2027-01-15",
+   "cats": [
+    "animation",
+    "classics"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Miss Piggy",
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "The Muppets' Kermit joins PIX! \u2014 bright green with his signature collar, mug in hand and a big cheerful smile.",
+   "event": null,
+   "retailer": null
+  },
+  {
+   "id": "sam-the-demon-hunter",
+   "name": "PIX! Sam: The Demon Hunter",
+   "handle": "sam-the-demon-hunter",
+   "url": "https://thrilljoy.com/products/sam-the-demon-hunter",
+   "type": "PIX2.0",
+   "img": "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6851-ThrilljoyPIX_-Supernatural-SamWinchester-O-Card.png?v=1797977486&width=800",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6851-ThrilljoyPIX_-Supernatural-SamWinchester-O-Card.png?v=1797977486&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6851-ThrilljoyPIX_-Supernatural-SamWinchester_Hero_-1.png?v=1797977486&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6851-ThrilljoyPIX_-Supernatural-SamWinchester_Hero.png?v=1797977486&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6851-ThrilljoyPIX_-Supernatural-Crowley_Chase_-1.png?v=1797977486&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6851-ThrilljoyPIX_-Supernatural-Crowley_Chase.png?v=1797977486&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6851-ThrilljoyPIX_-Supernatural-SamWinchester_SuperChase_-1.png?v=1797977486&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6851-ThrilljoyPIX_-Supernatural-SamWinchester_SuperChase.png?v=1797977486&width=800"
+   ],
+   "run": 7500,
+   "release": "2027-01-15",
+   "cats": [
+    "horror"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Crowley",
+   "super": {
+    "name": "Sam Winchester",
+    "pieces": 48
+   },
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Supernatural's Sam Winchester joins PIX! \u2014 shaggy brown hair, green jacket and plaid shirt, Ruby's knife in hand.",
+   "event": null,
+   "retailer": null
+  },
+  {
+   "id": "jinafire-the-golden-dragon",
+   "name": "PIX! Jinafire: The Golden Dragon",
+   "handle": "jinafire-the-golden-dragon",
+   "url": "https://thrilljoy.com/products/jinafire-the-golden-dragon",
+   "type": "PIX2.0",
+   "img": "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6885-ThrilljoyPIX_-MonsterHigh_-JinafireLong_-O-Card.png?v=1797977228&width=800",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6885-ThrilljoyPIX_-MonsterHigh_-JinafireLong_-O-Card.png?v=1797977228&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6885-ThrilljoyPIX_-MonsterHigh_-JinafireLong_Hero_-1.png?v=1797977227&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6885-ThrilljoyPIX_-MonsterHigh_-JinafireLong_Hero.png?v=1797977227&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6885-ThrilljoyPIX_-MonsterHigh_-C.A.Cupid_Chase_-1.png?v=1797977228&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6885-ThrilljoyPIX_-MonsterHigh_-C.A.Cupid_Chase.png?v=1797977227&width=800"
+   ],
+   "run": 6000,
+   "release": "2027-01-15",
+   "cats": [
+    "animation"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "C.A. Cupid",
+   "super": null,
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Monster High's Jinafire joins PIX! \u2014 green-and-black hair, golden dragon accessories, and a purple outfit with dragon-inspired details.",
+   "event": null,
+   "retailer": null
+  },
+  {
+   "id": "domo-the-purr-fect-monster",
+   "name": "PIX! Domo: The Purr-fect Monster",
+   "handle": "domo-the-purr-fect-monster",
+   "url": "https://thrilljoy.com/products/domo-the-purr-fect-monster",
+   "type": "PIX2.0",
+   "img": "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6846-ThrilljoyPIX_-Domo-Domo-O-Card.png?v=1797977081&width=800",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6846-ThrilljoyPIX_-Domo-Domo-O-Card.png?v=1797977081&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6846-ThrilljoyPIX_-Domo-Domo_Hero_-1.png?v=1797977081&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6846-ThrilljoyPIX_-Domo-Domo_Hero.png?v=1797977081&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6846-ThrilljoyPIX_-Domo-Domo_Chase_-1.png?v=1797977081&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6846-ThrilljoyPIX_-Domo-Domo_Chase.png?v=1797977081&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6846-ThrilljoyPIX_-Domo-Domo_SuperChase_-1.png?v=1797977081&width=800",
+    "https://cdn.shopify.com/s/files/1/0672/1096/9252/files/6846-ThrilljoyPIX_-Domo-Domo_SuperChase.png?v=1797977081&width=800"
+   ],
+   "run": 7500,
+   "release": "2027-01-15",
+   "cats": [
+    "animation"
+   ],
+   "in_stock": false,
+   "chase16": true,
+   "chase_name": "Domo",
+   "super": {
+    "name": "Skeleton Domo",
+    "pieces": 96
+   },
+   "ultra": null,
+   "hyper": null,
+   "roster": null,
+   "blurb": "Domo joins PIX! \u2014 dressed in a white cat costume with pink ears, his wide-open mouth showing off his sharp teeth.",
    "event": null,
    "retailer": null
   }
